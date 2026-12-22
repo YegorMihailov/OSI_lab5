@@ -66,7 +66,6 @@ int main(void) {
         }
     }
 
-    // сам адрес не пустой
     if (handle) {
         FreeLibrary(handle);
     }
